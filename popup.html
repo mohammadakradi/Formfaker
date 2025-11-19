@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Faker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📋 Form Faker</h1>
+      <p class="subtitle">Automatic Form Sampling & Test Data</p>
+    </header>
+
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Analyzing forms...</p>
+    </div>
+
+    <div id="error" class="error hidden">
+      <p class="error-message"></p>
+    </div>
+
+    <div id="noForms" class="info hidden">
+      <p>No forms detected on this page.</p>
+    </div>
+
+    <div id="formInfo" class="hidden">
+      <div class="stats">
+        <div class="stat-item">
+          <span class="stat-label">Forms:</span>
+          <span class="stat-value" id="formCount">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Fields:</span>
+          <span class="stat-value" id="fieldCount">0</span>
+        </div>
+      </div>
+
+      <div class="field-list" id="fieldList"></div>
+
+      <div class="actions">
+        <button id="fillFormBtn" class="btn btn-primary">
+          <span class="btn-icon">✨</span>
+          Fill Form with Fake Data
+        </button>
+        
+        <div class="bulk-section">
+          <div class="bulk-header">
+            <h3>Bulk Data Generation</h3>
+            <div class="bulk-controls">
+              <label for="rowCount">Rows:</label>
+              <input type="number" id="rowCount" min="1" max="10000" value="1000">
+            </div>
+          </div>
+          <div class="bulk-actions">
+            <button id="exportJsonBtn" class="btn btn-secondary">
+              <span class="btn-icon">📄</span>
+              Export as JSON
+            </button>
+            <button id="exportCsvBtn" class="btn btn-secondary">
+              <span class="btn-icon">📊</span>
+              Export as CSV
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

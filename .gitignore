@@ -1,0 +1,22 @@
+# Ignore all markdown files except README.md
+*.md
+!README.md
+
+# Node modules (if any)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Extension package
+*.zip
+*.crx
+*.pem
